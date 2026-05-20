@@ -35,7 +35,7 @@ function App() {
       .then(data => {
         setMovies(data.results || [])
       })
-      .catch(err => console.log('Блин, апишка упала:', err))
+      .catch(err => console.log('Блин,  апишка упала:', err))
   }, [selectedGenre])
 
  
@@ -138,7 +138,7 @@ function App() {
         <>
           <header className="hero">
             <h1>Найди свой идеальный фильм</h1>
-            <p>Тысячи фильмов, рейтинги.</p>
+            <p>Тысячи фильмов, рейитинги.</p>
             
             <div className="search-container">
               <input 
